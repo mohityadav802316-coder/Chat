@@ -1,0 +1,16 @@
+Mohit Music
+Copyright 2026 Mohityadav
+
+This project uses the following third-party components. Their respective
+copyright and license terms apply:
+- AndroidX / Jetpack Compose / AndroidX Media3: Apache License 2.0
+- Kotlin and kotlinx.coroutines: Apache License 2.0
+- Room: Apache License 2.0
+- OkHttp: Apache License 2.0
+- Coil: Apache License 2.0
+- YouTube Data API and YouTube IFrame Player: Google / YouTube API Services
+  Terms of Service and applicable developer policies apply.
+
+No third-party library source code is bundled in this repository. Resolve
+libraries through their official Maven repositories. Verify current notices
+and licenses for resolved dependency versions before redistribution.
